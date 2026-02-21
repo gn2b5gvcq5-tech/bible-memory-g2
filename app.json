@@ -1,0 +1,14 @@
+{
+  "package_id": "com.biblememory.eveng2",
+  "edition": "202601",
+  "name": "Bible Memory",
+  "version": "1.0.0",
+  "min_app_version": "0.1.0",
+  "tagline": "Memorize Scripture on G2",
+  "description": "Scripture memory app for Even G2. Add verses with AI suggestions, read and practice on your glasses.",
+  "author": "LoneWolf",
+  "entrypoint": "index.html",
+  "permissions": {
+    "network": ["*"]
+  }
+}
